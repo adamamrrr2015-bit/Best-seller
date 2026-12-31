@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LOLSTORE</title>
+<style>body{font-family:Arial;background:#0f0f1a;color:#fff;text-align:center;margin:0}.banner{background:linear-gradient(90deg,#ff004c,#7b2fff);padding:35px}.discount{color:#ffe600;font-size:24px;font-weight:bold}select{padding:15px;font-size:18px;border-radius:12px;margin:20px;width:92%;max-width:450px}.items{display:flex;flex-wrap:wrap;justify-content:center;gap:15px;padding:15px}.card{background:#1e1e32;padding:20px;border-radius:16px;width:160px}button{background:#25D366;color:#fff;border:0;padding:12px 18px;border-radius:10px;font-weight:bold}.old{text-decoration:line-through;color:#aaa}.price{color:#00ff88;font-size:20px;font-weight:bold}</style></head>
+<body>
+<div class="banner"><h1>Welcome to LOLSTORE!</h1><p class="discount">🔥 Discounts up to more than 25% OFF! 🔥</p><p>Payment: WhatsApp</p></div>
+<h2>Choose Your Map</h2>
+<select id="map" onchange="show()"></select>
+<div class="items" id="items"></div>
+<script>
+const data={
+"Blox Fruits":[["Dragon Fruit",150],["Leopard Fruit",120],["2x Money",80],["Dark Blade",100]],
+"Adopt Me":[["Shadow Dragon",200],["Frost Dragon",180],["Giraffe",150]],
+"Brookhaven RP":[["Premium House",70],["Fast Cars",50],["VIP",60]],
+"Pet Simulator 99":[["Huge Cat",110],["Titanic Pet",250],["100M Gems",40]],
+"Murder Mystery 2":[["Chroma Seer",90],["Godly Knife",85]],
+"Grow a Garden":[["Dragonfly",130],["Raccoon",140],["Golden Egg",60]],
+"Steal a Brainrot":[["Secret Brainrot",160],["God Brainrot",120]],
+"Blade Ball":[["Infinity Blade",90],["Explosion Ability",70]],
+"Fisch":[["Mythic Rod",80],["100k Coins",40]],
+"Rivals":[["Golden Skin",75],["VIP Pass",60]],
+"Dress To Impress":[["VIP Pass",70],["Custom Makeup",50]],
+"Doors":[["1000 Knobs",30],["Revive x10",45]],
+"Tower of Hell":[["VIP",65],["Speed Coil",35]],
+"Arsenal":[["Golden Gun",50],["All Skins",120]],
+"Bloxburg":[["Premium",80],["Large Plot",60]],
+"Jailbreak":[["Bugatti",150],["VIP",70]],
+"Piggy":[["All Skins",90],["VIP",60]],
+"Rainbow Friends":[["Blue Skin",50],["VIP",60]],
+"King Legacy":[["Dragon Fruit",110],["2x EXP",70]],
+"Shindo Life":[["Bloodline",100],["VIP",65]],
+"Anime Defenders":[["Secret Unit",180],["Gems x5000",50]],
+"Berry Avenue":[["Premium House",70],["Cars Pack",55]],
+"PLS DONATE":[["Stand VIP",40],["Booth Skin",35]],
+"BedWars":[["Kit Pack",90],["VIP",65]]
+};
+let sel=document.getElementById('map');
+sel.innerHTML='<option value="all">All Games</option>'+Object.keys(data).map(k=>`<option>${k}</option>`).join('');
+function show(){let m=sel.value,b=document.getElementById('items');b.innerHTML='';(m=='all'?Object.keys(data):[m]).forEach(k=>data[k].forEach(i=>{let p=Math.floor(i[1]*0.75);let msg=encodeURIComponent(`Hi LOLSTORE, I want to buy ${i[0]} from ${k} for ${p} Robux`);b.innerHTML+=`<div class="card"><h3>${i[0]}</h3><p>${k}</p><p class="old">${i[1]} Robux</p><p class="price">${p} Robux</p><button onclick="window.open('https://wa.me/201032856755?text=${msg}')">Buy on WhatsApp</button></div>`}))}show();
+</script></body></html>
