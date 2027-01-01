@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>NEON CITY 🚗</title>
+<style>
+body{margin:0;background:#000;color:#fff;font-family:Arial;text-align:center;overflow:hidden}
+h2{margin:10px;color:#0ff;text-shadow:0 0 15px #0ff}
+canvas{background:#111;border:2px solid #0ff;border-radius:15px;touch-action:none}
+button{background:#0ff;border:0;padding:12px 25px;border-radius:25px;font-size:18px;font-weight:bold;margin:8px}
+.pad button{width:65px;height:65px;border-radius:50%;font-size:25px}
+</style>
+</head>
+<body>
+<h2>🚗 NEON CITY GTA</h2>
+<div>💰 الفلوس: <span id="score">0</span> | ⭐ النجوم: <span id="stars">1</span></div>
+<canvas id="c" width="360" height="420"></canvas><br>
+<button onclick="start()">ابدأ الهروب 🔥</button>
+<div class="pad">
+<button ontouchstart="key
