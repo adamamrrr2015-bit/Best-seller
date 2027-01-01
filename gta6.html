@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GTA 6 Vice City — قريباً</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Cairo:wght@700;900&display=swap');
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#100b2b;color:#fff}
+body{min-height:100vh;display:grid;place-items:center;overflow:hidden;font-family:Cairo,Arial,sans-serif}
+.sky{position:fixed;inset:0;background:linear-gradient(180deg,#180e3e 0%,#5d1e68 43%,#ee547c 76%,#ffad70 100%)}
+.sun{position:absolute;width:min(48vw,390px);aspect-ratio:1;border-radius:50%;left:50%;top:48%;transform:translate(-50%,-50%);background:linear-gradient(#ffeaa0,#ff7c86);box-shadow:0 0 90px #ff6c99aa}
+.sun:after{content:"";position:absolute;inset:55% 0 0;background:repeating-linear-gradient(to bottom,transparent 0 10px,#6c2465 11px 16px);border-radius:0 0 999px 999px}
+.grid{position:absolute;left:-30%;right:-30%;bottom:-26%;height:52%;transform:perspective(250px) rotateX(58deg);transform-origin:top;background-image:linear-gradient(#ff70a5aa 1px,transparent 1px),linear-gradient(90deg,#ff70a5aa 1px,transparent 1px);background-size:48px 38px;mask-image:linear-gradient(to bottom,#000,transparent)}
+.palm{position:absolute;bottom:12%;font-size:clamp(70px,15vw,170px);filter:drop-shadow(0 8px 8px #18082b);opacity:.85}
+.p1{left:5%;transform:scaleX(-1)}.p2{right:4%;font-size:clamp(55px,12vw,140px)}
+.card{position:relative;z-index:2;text-align:center;width:min(92vw,850px);padding:35px 18px 42px}
+.brand{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:22px;direction:ltr;font:900 clamp(17px,3vw,27px) Orbitron,sans-serif;letter-spacing:2px;text-shadow:0 3px 0 #27113d}
+.star{width:49px;height:49px;display:grid;place-items:center;background:#fff;color:#17102c;clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 94%,50% 72%,21% 94%,32% 57%,2% 35%,39% 35%);font-size:0}
+h1{margin:0;direction:ltr;font:900 clamp(43px,10vw,105px)/.95 Orbitron,sans-serif;letter-spacing:-5px;color:#fff;text-shadow:4px 5px 0 #e73f89,8px 9px 0 #30205d,0 0 35px #ffb0c9}
+h2{margin:14px 0 0;direction:ltr;font:700 clamp(20px,5vw,45px) Orbitron,sans-serif;letter-spacing:clamp(3px,1vw,9px);color:#ffe6a1;text-shadow:3px 4px 0 #9e276c}
+.line{width:min(360px,70%);height:2px;background:linear-gradient(90deg,transparent,#fff,transparent);margin:32px auto 24px}
+.coming{font-size:clamp(25px,6vw,54px);font-weight:900;letter-spacing:2px;color:#fff;text-shadow:0 0 15px #ff77b8,3px 4px 0 #5c1c65}
+.sub{margin-top:8px;font-size:14px;letter-spacing:3px;color:#ffe3d5}
+footer{position:fixed;bottom:15px;left:0;right:0;text-align:center;font:11px Orbitron,sans-serif;color:#ffffffa6;letter-spacing:2px}
+@media(max-width:520px){.card{padding:25px 10px}.palm{bottom:9%}.brand{margin-bottom:30px}.line{margin:25px auto 20px}}
+</style>
+</head>
+<body>
+<div class="sky"><div class="sun"></div><div class="grid"></div></div>
+<div class="palm p1">🌴</div><div class="palm p2">🌴</div>
+<main class="card">
+ <div class="brand"><span class="star"></span><span>ROCKSTAR STYLE</span></div>
+ <h1>GTA 6</h1>
+ <h2>VICE CITY</h2>
+ <div class="line"></div>
+ <div class="coming">قريباً</div>
+ <div class="sub">THE CITY NEVER SLEEPS</div>
+</main>
+<footer>FAN-MADE CONCEPT • NOT AN OFFICIAL ROCKSTAR PRODUCT</footer>
+</body>
+</html>
